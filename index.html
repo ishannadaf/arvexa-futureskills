@@ -211,9 +211,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
       <!-- Brand Logo -->
       <a href="#home" class="flex items-center rounded-sm bg-light-surface px-2.5 py-1 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue">
-        <div class="h-10 w-40 sm:w-44 overflow-hidden flex items-center justify-center">
-          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlrJnzVlgG1rZQL_KP-9fiBJWrwhaD4rjWfUQxmTgWGMZxC6r7TCOGyka7lexJQuYe7t5UiA3nYIcn075A-VYz0mU7XBZZeVtkL2GK6mjAluKAWEdGWgr-sz6G_Ev3ikTOzPnfeXAiU_FHMXjla_9p4Ep-OBbDyUzti2rbv_4byI8O4-Po9G2mlX-FqmsWNde_k0q2Vh7iI5MFg0AZJiOrN11iVrXupVr225gzvj1vZu5oJYQ" alt="AARVEXA Technology &amp; Career Academy" class="w-full h-full object-cover scale-110" data-stitch-original-src="63beeaca45f591c1===../../images/aarvexa_logo.jpg">
-        </div>
+        <div class="h-10 w-40 sm:w-44 flex items-center justify-center">
+    <img
+        src="./images/screen.jpeg"
+        alt="AARVEXA Technology & Career Academy"
+        class="w-full h-full object-contain"
+        loading="eager"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+    />
+
+    <span class="hidden font-display font-bold text-xl tracking-wider text-primary-navy">
+        AARVEXA
+    </span>
+</div>
       </a>
 
       <!-- Desktop Navigation -->
